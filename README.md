@@ -17,4 +17,4 @@ This publishes the `dist` folder to a `gh-pages` branch. Then in your repo:
 **Settings → Pages → Source → Deploy from branch → gh-pages**
 
 Site will be live at:
-`https://maddaliarchana.github.io/portfolio/`
+`https://vemulaarchana.github.io/portfolio/`
